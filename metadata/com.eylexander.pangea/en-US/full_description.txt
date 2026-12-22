@@ -1,12 +1,12 @@
 A geography game to test what you know about the world, and learn the rest along the way.
 
-Every day there's a mystery country: you get its outline and six guesses, and each guess tells you how far off you are and in which direction.
+Every day there's a mystery country: you get its outline and six guesses, and each guess tells you how far off you are and in which direction. There's also a daily run: five quick questions, the same for everyone, one try.
 
-Then there are the quick games. Flags, capitals and outlines: 60 seconds, four choices, combos when you chain right answers. Whatever you got wrong shows up at the end with its capital, and comes back more often until you know it. Pin it asks you to find ten countries on a blank globe. Close-up starts zoomed right in on a bit of border and pulls back: the sooner you know it, the more points. Higher or lower asks whether the next country has more people, or is bigger, than the last one.
+Then there are the quick games. Flags, capitals and outlines: 60 seconds, four choices, combos when you chain right answers. Whatever you got wrong shows up at the end with its capital, and comes back more often until you know it. Once you have a record, you race against it. Pin it asks you to find ten countries on a blank globe. Close-up starts zoomed right in on a bit of border and pulls back: the sooner you know it, the more points. Higher or lower asks whether the next country has more people, or is bigger, than the last one.
 
 Some games are played on a globe you can spin. In Road trip you only see two countries, and you name the ones in between to connect them by land; every country you name shows up on the globe. In Neighbors you get one country and name everything it borders.
 
-The Atlas is a globe with a card for each country: capital, population, area. The countries you've found get colored in.
+The Atlas is a globe with a card for each country: capital, population, area. The countries you've found light up, on the home screen's globe too, and there are twelve stamps to collect along the way.
 
 You can stick to one continent, and pick Easy, Normal or Hard. Easy keeps to the countries most people know, Hard throws in the tiny islands and microstates.
 

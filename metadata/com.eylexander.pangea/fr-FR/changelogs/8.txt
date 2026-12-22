@@ -1,0 +1,6 @@
+L'accueil est construit autour du globe, coloré avec les pays que tu as trouvés.
+Tour du jour : cinq questions rapides, les mêmes pour tout le monde, un seul essai.
+Douze timbres à collectionner, et ce que tu as déjà fait compte.
+Drapeaux, Capitales et Silhouettes montrent si tu es en avance sur ton record pendant la partie.
+Le globe garde vraiment sa taille quand tu tapes, cette fois.
+Plus ou moins ne reste plus bloqué sur les deux mêmes pays.
