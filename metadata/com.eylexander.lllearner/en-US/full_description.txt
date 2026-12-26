@@ -1,13 +1,15 @@
-<p>Learn languages from French, in courses like the big language apps. The first course is <b>Taiwan Mandarin</b> (華語): traditional characters, pinyin and zhuyin, Taiwan vocabulary and pronunciation. The app itself is in French.</p>
+<p>Learn to speak with people, from French. Two courses: <b>Taiwan Mandarin</b> (華語: traditional characters, pinyin and zhuyin, Taiwan vocabulary and pronunciation) and <b>Korean</b> (한국어: hangul, official romanization, standard Seoul Korean). The app itself is in French.</p>
 <ul>
-<li><b>Lessons</b>: a path of short six-word lessons. Each new word comes with its characters, tone-colored pinyin or zhuyin, audio (normal and slow) and an example sentence, then is practised right away: meaning, recall, listening, tones.</li>
+<li><b>Spoken conversations, offline</b>: at the night market, in a restaurant, on the metro or getting to know someone, a character talks to you, asks you questions and listens to your answers, without you touching the phone. Subtitles on demand, the full text at the end. Needs the offline assistant (see below).</li>
+<li><b>Lessons</b>: a path of short six-word lessons. Each new word comes with its writing, pronunciation, audio (normal and slow) and an example sentence, then is practised right away. In Mandarin, each tone has its color.</li>
 <li><b>Spaced repetition</b>: learned words come back just before you would forget them.</li>
-<li><b>Practice</b> on the words you already know: mixed quiz, listening, tones, weak points.</li>
-<li><b>Dictionary</b> of about 6,900 words (essentials, then the TOCFL levels) with 7,000 example sentences.</li>
+<li><b>Practice</b> on the words you already know: a guided session that adapts to your answers, or listening, reading, writing, tones and your weak points.</li>
+<li><b>Dictionary</b>: about 6,900 Mandarin words (essentials, then the TOCFL levels) and 9,700 Korean ones (essentials, then three levels), with 10,700 example sentences. Chinese characters are broken down into their parts.</li>
+<li><b>Claude as a tutor</b>, if you like: tailored lessons, corrections, reading and writing based on your progress. Opens in the Claude app, with your account, or directly in LLLearner with your own API key. New words become your next lessons.</li>
 <li><b>Material You</b>: wallpaper colors on Android 12+, light and dark themes, themed icon.</li>
-<li><b>Claude as a tutor</b>: opens the Claude app with a prompt built from your progress (tailored lessons, role-plays, corrections, stories). Share Claude's reply back to LLLearner to import the new words as your next lessons. Uses your Claude subscription, no API key.</li>
 </ul>
+<p><b>The offline assistant</b> is optional: a language model (Gemma 4 E2B) that runs on the phone, without an account. It is a 2.5 GB download and needs Android 9, 6 GB of RAM and 3.4 GB of free space. It also does written role-plays, explains words and spots common mistakes. It sometimes mishears and gets things wrong, more often in Korean.</p>
 <p>The courses work offline. Internet access is only used to download the optional offline assistant, and to chat with Claude in the app if you add your own API key. The microphone is only used to speak in the offline assistant's role-plays: permission is asked at first use, and your recordings stay on the phone and are not kept.</p>
-<p>Audio uses the phone's text-to-speech: install the "Chinese (Taiwan)" voice if the app says it's missing.</p>
-<p>Word list: TOCFL. French glosses: CFDICT (CC BY-SA 3.0, chine-informations.com). Example sentences: Tatoeba (CC BY 2.0 FR, tatoeba.org).</p>
+<p>Audio uses the phone's text-to-speech: install the "Chinese (Taiwan)" or "Korean" voice if the app says it's missing.</p>
+<p>Mandarin: TOCFL word list, French glosses from CFDICT (CC BY-SA 3.0, chine-informations.com), characters from Make Me a Hanzi (LGPL 3). Korean: words and glosses adapted from 한국어기초사전, National Institute of Korean Language (CC BY-SA 2.0 KR, krdict.korean.go.kr). Example sentences: Tatoeba (CC BY 2.0 FR, tatoeba.org). Offline assistant: Gemma 4 E2B, Google (Apache 2.0).</p>
 <p>LLLearner is not affiliated with or endorsed by Anthropic.</p>
