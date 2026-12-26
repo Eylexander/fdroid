@@ -7,6 +7,7 @@
 <li><b>Material You</b>: wallpaper colors on Android 12+, light and dark themes, themed icon.</li>
 <li><b>Claude as a tutor</b>: opens the Claude app with a prompt built from your progress (tailored lessons, role-plays, corrections, stories). Share Claude's reply back to LLLearner to import the new words as your next lessons. Uses your Claude subscription, no API key.</li>
 </ul>
-<p>Works offline, without the network permission. Audio uses the phone's text-to-speech: install the "Chinese (Taiwan)" voice if the app says it's missing.</p>
+<p>The courses work offline. Internet access is only used to download the optional offline assistant, and to chat with Claude in the app if you add your own API key. The microphone is only used to speak in the offline assistant's role-plays: permission is asked at first use, and your recordings stay on the phone and are not kept.</p>
+<p>Audio uses the phone's text-to-speech: install the "Chinese (Taiwan)" voice if the app says it's missing.</p>
 <p>Word list: TOCFL. French glosses: CFDICT (CC BY-SA 3.0, chine-informations.com). Example sentences: Tatoeba (CC BY 2.0 FR, tatoeba.org).</p>
 <p>LLLearner is not affiliated with or endorsed by Anthropic.</p>
