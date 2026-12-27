@@ -2,5 +2,9 @@ Categories:
   - Graphics
 AuthorName: Eylexander
 SourceCode: https://github.com/Eylexander/memer
+AntiFeatures:
+  NonFreeNet:
+    en-US: The popular memes offered as templates are downloaded from imgflip.com. Nothing is sent, and the rest of the app works without them.
+    fr-FR: Les mèmes populaires proposés comme modèles sont téléchargés depuis imgflip.com. Rien n'est envoyé, et le reste de l'application fonctionne sans eux.
 
 # Title, descriptions and icon: metadata/com.eylexander.memer/{en-US,fr-FR}/ (fastlane names).
